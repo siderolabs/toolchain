@@ -38,6 +38,14 @@ steps:
       - |
         mkdir -p /rootfs/usr/include
         cp -rv usr/include/* /rootfs/usr/include
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/linux-headers.spdx.json
+      name: linux-headers
+      version: "{{ .linux_version }}"
+      licenses:
+        - GPL-2.0-only WITH Linux-syscall-note
+        - MIT
+        - BSD-3-Clause
 finalize:
   - from: /rootfs
     to: /

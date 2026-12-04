@@ -77,6 +77,15 @@ steps:
         ln -sv gcc /rootfs/usr/bin/cc
         mv /rootfs/usr/lib64/* /rootfs/usr/lib/
         rm -rf /rootfs/usr/lib64
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/gcc.spdx.json
+      name: gcc
+      version: "{{ .gcc_version }}"
+      cpes:
+        - cpe:2.3:a:gnu:gcc:{{ .gcc_version }}:*:*:*:*:*:*:*
+      licenses:
+        - GPL-3.0-or-later
+        - GPL-3.0-or-later WITH GCC-exception-3.1
 finalize:
   - from: /rootfs
     to: /

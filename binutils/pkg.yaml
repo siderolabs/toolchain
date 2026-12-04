@@ -30,6 +30,16 @@ steps:
       - |
         make DESTDIR=/rootfs install
         rm -r /rootfs/usr/share/man
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/binutils.spdx.json
+      name: binutils
+      version: '{{ .binutils_version | replace "_" "." }}'
+      cpes:
+        - 'cpe:2.3:a:gnu:binutils:{{ .binutils_version | replace "_" "." }}:*:*:*:*:*:*:*'
+      licenses:
+        - GPL-3.0-or-later
+        - BSD-3-Clause
+        - Zlib
 finalize:
   - from: /rootfs
     to: /

@@ -25,6 +25,14 @@ steps:
       - |
         cd build
         make DESTDIR=/rootfs install
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/make.spdx.json
+      name: make
+      version: "{{ .make_version }}"
+      cpes:
+        - cpe:2.3:a:gnu:make:{{ .make_version }}:*:*:*:*:*:*:*
+      licenses:
+        - GPL-3.0-or-later
 finalize:
   - from: /rootfs
     to: /
