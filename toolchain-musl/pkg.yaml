@@ -5,7 +5,7 @@ dependencies:
   - image: "{{ .stagex_prefix }}/core-diffutils:{{ .stagex_version }}@sha256:{{ .stagex_diffutils_sha256 }}"
 steps:
   - sources:
-      - url: https://www.musl-libc.org/releases/musl-{{ .musl_version }}.tar.gz
+      - url: https://sources.buildroot.net/musl/musl-{{ .musl_version }}.tar.gz
         destination: musl.tar.gz
         sha256: "{{ .musl_sha256 }}"
         sha512: "{{ .musl_sha512 }}"
