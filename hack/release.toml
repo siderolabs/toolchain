@@ -5,7 +5,7 @@ project_name = "toolchain"
 github_repo = "siderolabs/toolchain"
 match_deps = "^github.com/(siderolabs/[a-zA-Z0-9-]+)$"
 
-# previous = -
+previous = "v1.14.0"
 # pre_release = true
 
 # [notes]
