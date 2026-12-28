@@ -1,4 +1,4 @@
-# syntax = ghcr.io/siderolabs/bldr:v0.6.5
+# syntax = ghcr.io/siderolabs/bldr:v0.6.6
 
 format: v1alpha2
 
@@ -50,7 +50,7 @@ vars:
 
   # Stage(x) reproducibly built bootstrap toolchain. Please update when necessary to build newer toolchain
   stagex_prefix: ghcr.io/siderolabs/stagex
-  stagex_version: 2026.09.0
+  stagex_version: 2026.11.1
   stagex_binutils_sha256: bb6b264e2461975d6efa86b3ce1cc4e1e7bc50f960619a9c33baabfc1460c797
   stagex_bison_sha256: fad20481ea38e86b7cab907d13dd5cb2858c20611d0ad2a9d770bb9a0a74b9f5
   stagex_busybox_sha256: 59b3d3e754c09c408e598fe32c52bfbd99c3a0a7aa52c356768e1d3d9a46562f
@@ -59,7 +59,7 @@ vars:
   stagex_gawk_sha256: 9ccb5cf0503476bd228109be47ac8c37a99a0fdf7a1c78c429a694941de5217b
   stagex_gcc_sha256: 94b65c5b8d03071535cc4b9fb4885af1b09ac6104a2e8a07ac2568d1af2d2a03
   stagex_gmp_sha256: 936454dbcfafe69c91515f5bf7167ea76f038742da1d83cc199eac86f39d052d
-  stagex_go_sha256: f35470abfa4daddfcbd4eb13c39b73be94db0c2783837bd95a0d7b3bfe4013bb
+  stagex_go_sha256: 3a4f038ee871c73464091f78c81a981377fbcce3e2af094280b2d8707a5782f2
   stagex_isl_sha256: 9e92d996170979ceb188f178b9131a366f0e80cd1e1de5b25bfc499ca680d7ef
   stagex_libzstd_sha256: 1eaa728cfb332afa4969a59a8c7c9f83e762c59473625f67c2dec7016f5839ef
   stagex_linux_headers_sha256: 791f9837cc21dcaf282b0c5672e4135307b7ca00a0ef2953a97c15a0d79dc6b1
