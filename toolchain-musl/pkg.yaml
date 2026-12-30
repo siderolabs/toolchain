@@ -23,6 +23,8 @@ steps:
         patch -p1 < /pkg/patches/gb-iconv.patch
         patch -p1 < /pkg/patches/qsort.patch
         patch -p1 < /pkg/patches/regcomp-int-overflow.patch
+        patch -p1 < /pkg/patches/regcomp-int-overflow-2.patch
+        patch -p1 < /pkg/patches/netlink-validate-source.patch
 
         mkdir build
         cd build
